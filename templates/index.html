@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Video Detection System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    
+</head>
+<body>
+<div class="container">
+<h1>AI Video Detection System</h1>
+
+<form method="POST" enctype="multipart/form-data">
+    <input type="file" name="file" accept="image/*,video/*" required>
+    <br><br>
+    <button type="submit">Upload</button>
+</form>
+
+{% if file_type %}
+    <h3>Detected File Type: {{ file_type }}</h3>
+{% endif %}
+
+{% if prediction %}
+    <h3>Prediction: {{ prediction }} (Confidence: {{ confidence }}%)</h3>
+{% endif %}
+    <p>Note:Predictions may be wrong sometimes.</p>
+</div>
+</body>
+</html>
