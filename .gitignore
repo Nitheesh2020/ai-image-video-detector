@@ -1,4 +1,9 @@
 venv/
 __pycache__/
-uploads/
 *.pyc
+.env
+node_modules/
+dist/
+build/
+*.log
+uploads/
